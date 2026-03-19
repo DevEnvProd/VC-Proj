@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif-display: "Cormorant Garamond", serif;
+  --font-sans-modern: "Montserrat", sans-serif;
+  --font-serif-body: "Lora", serif;
+  --font-sans: "Inter", sans-serif;
+
+  --color-primary: #1A1A1A;
+  --color-gold: #C6A44B;
+  --color-burgundy: #800020;
+  --color-paper: #F8F5F0;
+  --color-ink: #2D2D2D;
+}
+
+@layer base {
+  body {
+    @apply bg-paper text-ink font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif-display;
+  }
+}
+
+.luxury-shadow {
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.1);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #C6A44B 0%, #E2C67D 50%, #C6A44B 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #C6A44B 0%, #E2C67D 50%, #C6A44B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
